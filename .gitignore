@@ -1,0 +1,27 @@
+# Secrets & environment variables (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.vercel/
+
+# FastF1 raw binary & SQLite caches (370MB+ — regenerated automatically on demand)
+backend/cache/*
+!backend/cache/.gitkeep
+!backend/cache/processed/
+!backend/cache/processed/**
+
+# OS / Editor
+.DS_Store
+Thumbs.db
